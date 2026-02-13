@@ -1,0 +1,138 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background-color: #f2f4f8;
+}
+
+/* Mobile Frame */
+.mobile-container {
+    width: 390px;
+    min-height: 844px;
+    background: #ffffff;
+    margin: 30px auto;
+    border-radius: 30px;
+    padding: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Logo */
+.logo {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.logo img {
+    width: 120px;
+}
+
+/* Title */
+.title {
+    text-align: center;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.subtitle {
+    text-align: center;
+    color: gray;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* Role Switch */
+.role-switch {
+    display: flex;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.role-switch button {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.active {
+    background: #3f66d4;
+    color: white;
+}
+
+.inactive {
+    background: #e5e7eb;
+}
+
+/* Input */
+.input {
+    width: 100%;
+    padding: 14px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+/* Button */
+.btn-primary {
+    width: 100%;
+    padding: 14px;
+    background: #3f66d4;
+    color: white;
+    border: none;
+    border-radius: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* Cards */
+.card {
+    background: #f8f9fc;
+    padding: 18px;
+    border-radius: 18px;
+    margin-bottom: 16px;
+}
+
+/* Profile Header */
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.profile-header img {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Action buttons */
+.action-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.action-row button {
+    flex: 1;
+}
+
+/* Schedule row */
+.schedule-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.small-btn {
+    background: #3f66d4;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+}
